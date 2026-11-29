@@ -52,9 +52,15 @@ h2 .no{font-family:var(--font-mono);font-size:var(--fs-caption);color:var(--acce
 .wait{border-left:3px solid var(--warn)}
 
 table{width:100%;border-collapse:collapse;font-size:var(--fs-small);margin:8px 0 0}
-table.pick th:first-child,table.pick td:first-child{width:20%}
-table.pick th:nth-child(2),table.pick td:nth-child(2){width:15%}
-table.pick th:nth-child(3),table.pick td:nth-child(3){width:13%}
+table.pick{table-layout:fixed}
+table.pick th:nth-child(1),table.pick td:nth-child(1){width:18%}
+table.pick th:nth-child(2),table.pick td:nth-child(2){width:9%}
+table.pick th:nth-child(3),table.pick td:nth-child(3){width:21%}
+table.pick th:nth-child(4),table.pick td:nth-child(4){width:30%}
+table.slots{table-layout:fixed}
+table.slots th:nth-child(1),table.slots td:nth-child(1){width:22%}
+table.slots th:nth-child(2),table.slots td:nth-child(2){width:15%}
+table.slots th:nth-child(3),table.slots td:nth-child(3){width:15%}
 th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
 th{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;
   color:var(--muted);border-bottom:1px solid var(--rule-strong);font-weight:500}
@@ -237,6 +243,25 @@ footer{padding:34px 0 60px;font-size:var(--fs-small);color:var(--muted)}
             전화 958 91 31 25 또는 granadareservas@hammamalandalus.com
             (<a href="https://granada.hammamalandalus.com/en/promo/siente-el-hammam/">조건 원문</a>)</td>
           </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="sub" style="margin-top:22px">같은 5% 요금으로 <b>2인 합계</b>를 슬롯별로 뽑으면 이렇게 나온다
+    (함맘 장바구니의 “Price for other sessions”). <b>10:00이 178.60€로 가장 싸고</b>,
+    오후·저녁은 더 비싸다 — 16:00이 18:00보다 5.70€ 싼 셈이다.</p>
+    <div class="tw">
+      <table class="slots">
+        <thead><tr><th>슬롯</th><th>2인 합계</th><th>원화</th><th>판단</th></tr></thead>
+        <tbody>
+          <tr class="best"><td>10:00</td><td class="num">178.60€</td><td class="num">261,229</td>
+            <td>가장 싸지만 알함브라 08:30 관람과 겹친다</td></tr>
+          <tr><td>12:00 · 14:00 · 24:00</td><td class="num">184.30€</td><td class="num">269,566</td>
+            <td>12:00은 점심과 겹치고, 14:00은 관람 직후라 빠듯</td></tr>
+          <tr><td>16:00 · 22:00</td><td class="num">188.10€</td><td class="num">275,124</td>
+            <td><b>16:00 = 관람·점심 뒤 첫 여유 슬롯</b></td></tr>
+          <tr><td>18:00 · 20:00</td><td class="num">193.80€</td><td class="num">283,462</td>
+            <td>금요일 저녁은 사람이 몰리고 5.70€ 더 비싸다</td></tr>
         </tbody>
       </table>
     </div>
