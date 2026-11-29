@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>알함브라 · 함맘 예매 직전 브리핑 — 2027-02-19 그라나다</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Gowun+Batang:wght@400;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/tokens.css">
+<style>
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);
+  font-size:var(--fs-body);line-height:1.75;-webkit-font-smoothing:antialiased;
+  word-break:keep-all;line-break:strict;overflow-wrap:break-word;hyphens:none}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:99;opacity:.035;
+  background-image:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad-x)}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.topbar{position:sticky;top:0;z-index:40;background:var(--paper);border-bottom:1px solid var(--rule)}
+.topbar .wrap{display:flex;align-items:baseline;gap:14px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.topbar .brand{font-family:var(--font-display);font-weight:700;font-size:var(--fs-small)}
+.topbar .links{margin-left:auto;display:flex;gap:14px;font-family:var(--font-mono);font-size:var(--fs-caption);flex-wrap:wrap}
+.topbar a{text-decoration:none;border-bottom:1px solid currentColor}
+
+.hero{padding:64px 0 30px;border-bottom:3px solid var(--rule-strong)}
+.kicker{font-family:var(--font-mono);font-size:var(--fs-caption);letter-spacing:.14em;
+  text-transform:uppercase;color:var(--accent);margin:0 0 18px}
+.hero h1{font-family:var(--font-display);font-weight:700;font-size:clamp(1.9rem,4.6vw,3rem);
+  line-height:1.12;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero .lede{max-width:60ch;color:var(--ink-soft);margin:0}
+
+section{padding:38px 0;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+h2{font-family:var(--font-display);font-size:1.55rem;margin:0 0 6px;letter-spacing:-.01em}
+h2 .no{font-family:var(--font-mono);font-size:var(--fs-caption);color:var(--accent);
+  letter-spacing:.1em;display:block;margin-bottom:6px}
+.sub{color:var(--muted);margin:0 0 22px;font-size:var(--fs-small)}
+
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--paper-clean);border:1px solid var(--rule);padding:18px 20px}
+.card h3{margin:0 0 8px;font-size:var(--fs-body);font-family:var(--font-body);font-weight:700}
+.card p{margin:0;font-size:var(--fs-small);color:var(--ink-soft)}
+.card .tag{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--muted);display:block;margin-bottom:8px}
+.ok{border-left:3px solid var(--ok)}
+.bad{border-left:3px solid var(--accent)}
+.wait{border-left:3px solid var(--warn)}
+
+table{width:100%;border-collapse:collapse;font-size:var(--fs-small);margin:8px 0 0}
+table.pick th:first-child,table.pick td:first-child{width:20%}
+table.pick th:nth-child(2),table.pick td:nth-child(2){width:15%}
+table.pick th:nth-child(3),table.pick td:nth-child(3){width:13%}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--muted);border-bottom:1px solid var(--rule-strong);font-weight:500}
+td.num{font-family:var(--font-mono);white-space:nowrap}
+tr.best td{background:var(--pick)}
+.badge{display:inline-block;font-family:var(--font-mono);font-size:10px;letter-spacing:.06em;
+  padding:1px 6px;border:1px solid currentColor;margin-left:6px;vertical-align:2px}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+
+.callout{background:var(--paper-2);border-left:3px solid var(--accent);padding:16px 20px;margin:20px 0 0}
+.callout p{margin:0 0 8px;font-size:var(--fs-small)}
+.callout p:last-child{margin:0}
+.callout b{color:var(--accent)}
+
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 18px 46px;font-size:var(--fs-small)}
+ol.steps li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:0;
+  font-family:var(--font-mono);font-size:12px;color:var(--accent);border:1px solid var(--accent);
+  width:28px;height:28px;display:grid;place-items:center}
+ol.steps li > b:first-child{display:block;font-size:var(--fs-body);margin-bottom:3px}
+
+.tl{font-family:var(--font-mono);font-size:13px;line-height:2;background:var(--paper-2);
+  border:1px solid var(--rule);border-left:3px solid var(--accent);padding:16px 20px;
+  overflow-x:auto;white-space:pre;margin:0}
+.tl b{color:var(--accent)}
+
+footer{padding:34px 0 60px;font-size:var(--fs-small);color:var(--muted)}
+
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="brand">이베리아 2027-02 · 예매 브리핑</span>
+    <span class="links">
+      <a href="index.html">요약</a>
+      <a href="itinerary.html">일정</a>
+      <a href="reservations.html">예약 캘린더</a>
+      <a href="accommodation.html">숙소</a>
+    </span>
+  </div>
+</div>
+
+<header class="hero wrap">
+  <p class="kicker">D7 · 2027-02-19 금요일 · 그라나다 — 2026-11-30 실측</p>
+  <h1>알함브라 08:30, 그다음 <em>함맘 16:00</em></h1>
+  <p class="lede">두 건 모두 슬롯이 열려 있는 것을 화면에서 직접 확인했다. 남은 문제는 하나 —
+  알함브라 <b>공식 사이트가 캡차 오류로 달력을 못 여는 것</b>. 대안 판매처 가격과 함맘 할인 3안을
+  실제 장바구니 금액으로 정리했다.</p>
+</header>
+
+<main>
+
+<section>
+  <div class="wrap">
+    <h2><span class="no">01 · NOW</span>지금 상태 세 줄</h2>
+    <p class="sub">읽은 시각 2026-11-30. 그 뒤로 바뀔 수 있는 것은 슬롯 수뿐이다.</p>
+    <div class="grid">
+      <div class="card bad">
+        <span class="tag">알함브라 · 공식</span>
+        <h3>달력이 안 열린다</h3>
+        <p>결제 페이지의 reCAPTCHA 프레임이 <b>“이 사이트가 reCAPTCHA Enterprise 무료 할당량을
+        초과했습니다”</b>를 띄운다. 캡차 자체가 실패하니 날짜·시간 선택 단계로 넘어가지 못한다.
+        사이트 전체 장애는 아니고 <b>캡차 서비스 쪽 문제</b>라, 며칠 뒤 재시도하면 살아날 수 있다.</p>
+      </div>
+      <div class="card ok">
+        <span class="tag">알함브라 · 대안</span>
+        <h3>08:30 살 수 있다</h3>
+        <p>GetYourGuide <b>상품 75398</b>에서 2/19 08:30부터 17:00까지 16개 슬롯이 전부 열려 있다.
+        2인 <b>₩81,758</b>. 단 <b>환불 불가</b>.</p>
+      </div>
+      <div class="card ok">
+        <span class="tag">함맘 · 16:00</span>
+        <h3>잔여 6, 할인도 된다</h3>
+        <p>MIMMA45(bano 45′ + 마사지 45′)이 16:00에 6자리 남았다. 요금제를
+        <b>Alhambra Special rates</b>로 바꾸면 99€ → <b>94.05€</b>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2><span class="no">02 · ALHAMBRA</span>어디서 사는 게 맞나</h2>
+    <p class="sub">2/19(금) 나스리 궁전 08:30 기준. 겨울 개장 08:30~18:00.</p>
+    <div class="tw">
+      <table>
+        <thead>
+          <tr><th>판매처 · 상품</th><th>2/19 슬롯</th><th>2인 가격</th><th>취소·변경</th><th>실제로 겪는 일</th></tr>
+        </thead>
+        <tbody>
+          <tr class="best">
+            <td><b>GetYourGuide 75398</b><span class="badge">권장</span><br>
+              알함브라 &amp; 나스르 궁전 입장권<br>
+              <a href="https://www.getyourguide.com/ko-kr/granada-l207/alhambra-general-with-nasrid-palaces-ticket-t75398/?date_from=2027-02-19&date_to=2027-02-19">상품 페이지</a></td>
+            <td class="num">08:30 · 09:00 · 09:30<br>10:00 · 10:30 · 11:30<br>12:00 … 17:00</td>
+            <td class="num"><b>₩81,758</b><br>1인 40,879</td>
+            <td class="num">환불 불가</td>
+            <td>당일 QR 입장. 매표소 줄 없음. 여권 원본 지참. 예약 시 참가자 이름·여권번호 입력.</td>
+          </tr>
+          <tr>
+            <td><b>공식</b> Alhambra General<br>
+              <a href="https://tickets.alhambra-patronato.es/producto/alhambra-general/">tickets.alhambra-patronato.es</a></td>
+            <td class="num">조회 불가<br><small>캡차 오류</small></td>
+            <td class="num">€44.16<br>(약 64,591)</td>
+            <td class="num">구매 후 15% 수수료<br>변경 가능</td>
+            <td>가장 싸고 가장 안전. <b>지금은 살 수 없다</b> — 재시도 대상.</td>
+          </tr>
+          <tr>
+            <td>GetYourGuide 30189<br>오디오가이드 포함<br><a href="https://www.getyourguide.com/ko-kr/granada-l207/granada-alhambra-entry-ticket-with-audio-guide-t30189/?date_from=2027-02-19&date_to=2027-02-19">상품 페이지</a></td>
+            <td class="num">08:30 · 09:00 · 10:00<br>11:00 · 12:00 · 13:00 · 14:00</td>
+            <td class="num">₩144,536<br>1인 72,268</td>
+            <td class="num">2일 전까지 60% 환불</td>
+            <td><b>바우처를 티켓으로 교환해야 한다</b> — Paseo de la Sabica 28 그라나비시온 센터.
+            궁전 입구가 아니라 그 앞 상점이다. 값은 두 배.</td>
+          </tr>
+          <tr>
+            <td>GetYourGuide 382833<br>오디오가이드 포함<br><a href="https://www.getyourguide.com/ko-kr/granada-l207/alhambra-ticket-with-audioguide-t382833/?date_from=2027-02-19&date_to=2027-02-19">상품 페이지</a></td>
+            <td class="num">10:00 · 12:30만</td>
+            <td class="num">₩96,358<br>1인 48,179</td>
+            <td class="num">2일 전까지 60% 환불</td>
+            <td>08:30이 없다. 오전 일정이면 탈락.</td>
+          </tr>
+          <tr>
+            <td>Klook · 마이리얼트립</td>
+            <td class="num">—</td>
+            <td class="num">—</td>
+            <td class="num">—</td>
+            <td>Klook은 지금 <b>투어 상품만</b> 검색되고 입장권 단품이 안 잡힌다.
+            마이리얼트립은 2월 미오픈. 둘 다 후보에서 뺀다.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout">
+      <p><b>결론.</b> 08:30이 목표면 GetYourGuide 75398 하나뿐이다. 공식 대비 2인 <b>약 1.7만원</b> 비싸고
+      환불이 안 되지만, 2월 비수기 평일 오전이라 취소 위험은 낮다.</p>
+      <p><b>공식이 살아나면?</b> 공식은 €22.08(1인)에 변경 수수료 15%가 붙는다. 2월분은 매월 1일에
+      20%가 추가로 풀리므로 <b>2027-01-01</b>에 한 번 더 열린다. 다만 08:30 슬롯은 그때까지 남아 있을
+      보장이 없다 — 지금 GYG로 잡고, 공식이 열리면 그쪽으로 갈아타는 판단은 <b>환불 불가</b>라 손실이 생긴다.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2><span class="no">03 · HAMMAM</span>같은 16:00, 세 가지 값</h2>
+    <p class="sub">MIMMA45 = 아랍 목욕 45분 + 릴랙싱 마사지 45분. 바노도르(수영복) 필수, 현장 구매 가능.</p>
+    <div class="tw">
+      <table class="pick">
+        <thead>
+          <tr><th>적용 요금</th><th>1인</th><th>2인 합계</th><th>조건</th><th>지금 되는가</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>정가 (Regular rate)</td>
+            <td class="num">99.00€</td>
+            <td class="num">198.00€ · 289,605원</td>
+            <td>없음</td>
+            <td>—</td>
+          </tr>
+          <tr class="best">
+            <td><b>Alhambra Special rates</b><span class="badge">확인함</span></td>
+            <td class="num">94.05€</td>
+            <td class="num"><b>188.10€ · 275,124원</b></td>
+            <td>알함브라 <b>원본 티켓</b> 제시 · 방문일이 함맘 예약일 기준 <b>15일 이내</b> ·
+              1인 1매 · MIMMA/MIDRA 전 요일·전 타임 · <b>중복 프로모 불가</b></td>
+            <td>장바구니에 담아 <b>188.10€ 실제 확인</b>.
+            (<a href="https://granada.hammamalandalus.com/en/promo/alhambra/">할인 조건 원문</a>)</td>
+          </tr>
+          <tr>
+            <td><b>Feel the Hammam</b> 2인 프로모</td>
+            <td class="num">82.50€</td>
+            <td class="num"><b>165.00€ · 241,337원</b></td>
+            <td>12·14·16·18·20시 슬롯만 · <b>온라인 예약 2026-11-30까지</b> ·
+              변경 불가 · 다른 프로모·특가와 중복 불가</td>
+            <td><b>오늘까지</b>. 사이트에서 자동 적용이 안 된다 — 장바구니에 담으면 198€로 나온다.
+            전화 958 91 31 25 또는 granadareservas@hammamalandalus.com
+            (<a href="https://granada.hammamalandalus.com/en/promo/siente-el-hammam/">조건 원문</a>)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout">
+      <p><b>5% 할인의 함정.</b> 조건이 “<b>원본 알함브라 티켓</b>”이다. 공식 티켓이면 그대로 통과하지만,
+      GetYourGuide 바우처로 살 경우 <b>현장에서 거절될 수 있고</b> 그때는 차액(4.95€/인)을 접수처에서
+      낸다. 두 장이면 9.90€ — 프로모(165€)와 5%할인(188.10€)의 차이 23.10€보다 작으므로
+      <b>바우처로도 5% 시도는 남는 장사</b>다.</p>
+      <p><b>둘은 같이 못 쓴다.</b> 165€ 프로모를 잡으면 알함브라 할인은 적용되지 않는다. 165€가 이긴다.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2><span class="no">04 · ORDER</span>예매 순서</h2>
+    <p class="sub">함맘 결제 화면에서 알함브라 티켓을 요구하므로, 알함브라를 먼저 끝낸다.</p>
+    <ol class="steps">
+      <li><b>알함브라 — 공식 재시도 (5분)</b>
+        <a href="https://compratickets.alhambra-patronato.es/reservarEntradas.aspx?opc=142&gid=432&lg=en-GB&m=GENERAL">공식 예약 페이지</a>를 열어 날짜 달력이 뜨는지 본다. 뜨면 결제까지 간다.
+        캡차 오류가 그대로면 바로 2번으로.</li>
+      <li><b>알함브라 — GYG 75398, 08:30, 성인 2명</b>
+        <a href="https://www.getyourguide.com/ko-kr/granada-l207/alhambra-general-with-nasrid-palaces-ticket-t75398/?date_from=2027-02-19&date_to=2027-02-19">상품 페이지</a> → 인원 2로 → <b>예약 가능 여부 확인</b> → 08:30 선택 →
+        계속하기 → 이메일·참가자 이름·여권번호 → 결제. <b>₩81,758</b>(2인, 세금·수수료 포함).
+        환불 불가이므로 날짜를 세 번 확인한다.</li>
+      <li><b>함맘 — 165€ 프로모가 되면 전화 (오늘까지)</b>
+        되면 2인 165€(약 241,337원)로 가장 싸다. 안 되면 4번.</li>
+      <li><b>함맘 — 온라인 16:00 MIMMA45 × 2, Alhambra 요금제</b>
+        <a href="https://granadareservas.hammamalandalus.com/datos-reserva.php?id=en">예약 화면</a> → 2월 19일 → 16:00 → MIMMA45 카드에서
+        <b>Alhambra Special rates</b> 선택 → ADD 두 번 → 총 188.10€.
+        <b>요금제를 고른 직후에 ADD를 눌러야</b> 두 번째 장도 할인가로 담긴다(안 그러면 99€로 들어간다).</li>
+      <li><b>48시간 전 무료 취소 기한을 캘린더에</b>
+        함맘은 예약일 48시간 전까지 무료 취소·변경. <b>2027-02-17 16:00</b> 알람.</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2><span class="no">05 · DAY</span>2/19 하루</h2>
+    <p class="sub">겨울 운영 08:30~18:00. 나스리 궁전은 시간 고정, 나머지는 그날 자유.</p>
+    <pre class="tl"><b>08:00</b>  숙소 → C30 버스 → 알함브라 입구 (€1.60×2)
+<b>08:30</b>  나스리 궁전 입장 (예약 시간 = 이 시간)
+<b>09:30</b>  알카사바 → 카를로스 5세 궁전
+<b>11:00</b>  헤네랄리페 · 파르탈
+<b>13:00</b>  관람 종료 → 내리막 도보 20분
+<b>13:20</b>  쿠니니 점심 (소금구이 농어 · 아로스 깔도소)
+<b>14:40</b>  도보 12분 → Santa Ana 16
+<b>16:00</b>  함맘 MIMMA45 (1시간 30분)
+<b>17:30</b>  종료 → 보데가스 카스타녜다 하몬·베르무트 (도보 5분)
+<b>20:00</b>  저녁</pre>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2><span class="no">06 · RISK</span>결제 전에 확인할 것</h2>
+    <div class="grid two">
+      <div class="card wait">
+        <span class="tag">여권</span>
+        <h3>원본만 통한다</h3>
+        <p>알함브라는 <b>여권 원본</b> 없으면 입장 불가(사본·사진 불가). 예약 이름·번호가 실물과
+        글자 단위로 같아야 한다. 두 사람 것 모두 결제 화면에서 입력한다.</p>
+      </div>
+      <div class="card wait">
+        <span class="tag">카드</span>
+        <h3>3D Secure</h3>
+        <p>GYG는 한국 카드로 잘 넘어가지만 스페인 사이트는 자주 막힌다. 함맘 결제 전에 앱 인증
+        수단을 미리 열어 둔다.</p>
+      </div>
+      <div class="card wait">
+        <span class="tag">함맘</span>
+        <h3>문진표</h3>
+        <p>예약 확정 메일에 건강 문진표가 링크로 온다. <b>방문 전에 제출</b>하지 않으면 접수에서
+        지연된다. 수영복 필수, 수건·락커는 포함.</p>
+      </div>
+      <div class="card wait">
+        <span class="tag">시간</span>
+        <h3>나스리 궁전은 못 바꾼다</h3>
+        <p>예약한 시간이 곧 궁전 입장 시간이고 변경 불가. 08:30은 개장과 동시라 입구가 가장 붐빈다
+        — 15분 일찍 도착해 줄을 선다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p>값은 2026-11-30 화면 실측. 유로 환산은 1€ = 1462.65원(2026-11-27). 슬롯 수는 실시간으로 변한다.
+  알함브라 공식 사이트는 캡차 오류로 조회 불가였고, 그 값은 공식 상품 페이지에 표시된 정가다.</p>
+  <p><a href="reservations.html">예약 캘린더 전체</a> · <a href="itinerary.html">일차별 일정</a> ·
+  <a href="index.html">여행 요약</a></p>
+</footer>
+
+</body>
+</html>

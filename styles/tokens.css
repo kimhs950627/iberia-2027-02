@@ -10,6 +10,9 @@
   --muted: #5F5A51;
   --rule: #D8D0C0;
   --rule-strong: #1E2A22;
+  --ok: #3F6B4F;      /* 확인 완료 · 가능 */
+  --warn: #A98524;    /* 확인 필요 */
+  --pick: #F1ECE1;    /* 권장 행 배경 */
 
   /* type */
   --font-display: "Fraunces", "Gowun Batang", Georgia, serif;
