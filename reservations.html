@@ -55,6 +55,31 @@ tr.detail td{border-bottom:2px solid var(--rule-strong);padding-top:0}
   border-left:3px solid var(--accent);padding:10px 14px}
 
 .tail{max-width:var(--maxw);margin:0 auto;padding:56px var(--pad-x) 96px}
+
+/* ── 숙박 확정안 (최우선) ─────────────────────────────── */
+.stays{max-width:var(--maxw);margin:0 auto;padding:44px var(--pad-x) 8px}
+.stays .head h2{font-family:var(--font-display);font-weight:700;font-size:var(--fs-h3);margin:0 0 8px}
+.stays .head p{margin:0 0 26px;color:var(--ink-soft);font-size:var(--fs-small);max-width:66ch}
+.stays .sum{font-family:var(--font-mono);font-size:12px;color:var(--muted);
+  border:1px solid var(--rule);background:var(--paper-2);padding:12px 16px;margin:0 0 26px}
+.stays .sum b{color:var(--accent)}
+.stay{display:grid;grid-template-columns:44px 1fr;gap:0 14px;padding:20px 0;
+  border-top:1px solid var(--rule);align-items:start}
+.stay:last-child{border-bottom:2px solid var(--rule-strong)}
+.stay-no{font-family:var(--font-display);font-weight:700;font-size:22px;color:var(--accent);margin:0}
+.stay-when{font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;color:var(--accent);margin:2px 0 4px}
+.stay h3{font-family:var(--font-display);font-weight:700;font-size:var(--fs-lead);margin:0 0 6px;line-height:1.3}
+.grade{font-family:var(--font-mono);font-size:11px;font-weight:500;letter-spacing:.05em;
+  color:var(--ink-soft);border:1px solid var(--rule-strong);padding:1px 6px;vertical-align:3px;white-space:nowrap}
+.stay-meta{margin:0 0 8px;font-size:13px;color:var(--ink-soft)}
+.stay-meta b{font-family:var(--font-mono);color:var(--ink);font-variant-numeric:tabular-nums}
+.stay-memo{margin:0 0 12px;font-size:13px;color:var(--ink-soft);max-width:70ch}
+.stay-foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0}
+.stay-where{font-size:12px;color:var(--muted)}
+.stay-loc{font-size:12px;font-family:var(--font-mono)}
+.stay-book{margin-left:auto;font-family:var(--font-mono);font-size:12px;letter-spacing:.03em;
+  text-decoration:none;color:var(--paper);background:var(--accent);padding:6px 14px;border-radius:2px}
+.stay-book:hover{opacity:.88}
 .tail h2{font-family:var(--font-display);font-size:var(--fs-h3);margin:0 0 16px}
 .tail li,.tail p{font-size:var(--fs-small);color:var(--ink-soft)}
 
@@ -71,12 +96,17 @@ tr.detail td{border-bottom:2px solid var(--rule-strong);padding-top:0}
   tr.detail td{padding-bottom:2px}
   .flow{font-size:11px;overflow-x:auto}
   td.price,td.site,td.open{white-space:normal;word-break:break-word}
+  .stay{grid-template-columns:32px 1fr;gap:0 10px}
+  .stay-no{font-size:18px}
+  .stay h3{font-size:var(--fs-small)}
+  .stay-book{margin-left:0}
 }
 @media print{
   .topbar,.tail,.flow{display:none}
   table.cal tr{break-inside:avoid}
   body::after{display:none}
 }
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 </style>
 </head>
 <body>
@@ -106,6 +136,75 @@ tr.detail td{border-bottom:2px solid var(--rule-strong);padding-top:0}
 <b>2026-12-21</b>  사그라다(2개월 전) · 부엘링 · 라이언
 <b>2026-12-20</b>  몬세라트 교통 · (선택) 투리나 2월 편성 확인
 <b>2027-01-22</b>  에스콜라니아(1개월 전) · 알사 버스</div>
+</section>
+
+<section class="stays">
+  <div class="head">
+    <h2>먼저 이 네 곳 — 숙소 확정안</h2>
+    <p>이 페이지에서 <b>가장 먼저 해야 할 일</b>은 숙소 네 곳을 <b>무료취소 조건으로 선점</b>하는 거예요.
+       아래 순서대로 체크인 날짜를 넣고 예약 페이지를 열면 돼요. 값은 2026-11-27 재조회 기준이고, 결제 화면에서 한 번 더 확인해 주세요.</p>
+    <p class="sum">합계 <b>918,696원</b> / 9박 · 2인 · 4도시 &nbsp;|&nbsp; 도시세(포르투 18,334 + 바르셀로나 77,002) <b>95,336원 별도</b></p>
+  </div>
+
+<article class="stay">
+  <p class="stay-no">1</p>
+  <div class="stay-body">
+    <p class="stay-when">포르투 · 2/14–16 · 2박 · 2/14 체크인</p>
+    <h3>Porto A.S. 1829 Hotel <span class="grade">4성급</span></h3>
+    <p class="stay-meta">평점 <b>4.6 · 793후기</b> · 1박 <b>95,358원</b> · 구간 총 <b>190,716원</b>(2인)</p>
+    <p class="stay-memo">5성급을 내리고 고른 4성급이에요. 리베이라·렐루 서점·볼량 시장이 모두 도보권이고, 도시세 €3·1인·1박(18,334원)은 별도예요.</p>
+    <p class="stay-foot">
+      <span class="stay-where">São Bento 역 도보 6분</span>
+      <a class="stay-loc" href="https://www.google.com/maps/search/?api=1&query=Porto+A.S.+1829+Hotel" target="_blank" rel="noopener">지도에서 보기</a>
+      <a class="stay-book" href="https://www.google.com/travel/search?q=Porto%20hotels&checkin=2027-02-14&checkout=2027-02-16&hl=ko&gl=kr&ved=2ahUKEwi5ismEk6iYAxU5UsIFHQrQC-QQyvcEegQIAxA7&qs=MidDaGtJc0pmaC1jX3l3T3NjR2cwdlp5OHhNV05zWjJadVpITmZFQUU4DQ&ts=CAESCgoCCAMKAggDEAAaUQozEjEyJDB4ZDI0NjVhYmM0ZTE1M2MxOjB4YTY0OGQ5NTY0MGIxMTRiYzoJ7Y-s66W07YagEhoSFAoHCOoPEAwYBhIHCOoPEAwYBxgBMgIQACoLCgk6A0tSV2ICCAE" target="_blank" rel="noopener">예약 페이지 열기</a>
+    </p>
+  </div>
+</article>
+
+<article class="stay">
+  <p class="stay-no">2</p>
+  <div class="stay-body">
+    <p class="stay-when">세비야 · 2/16–18 · 2박 · 2/16 체크인</p>
+    <h3>에어비앤비 「넓은 트윈 침실과 욕실」 <span class="grade">에어비앤비</span></h3>
+    <p class="stay-meta">평점 <b>4.81 · 443후기</b> · 1박 <b>72,267원</b> · 구간 총 <b>144,534원</b>(2인)</p>
+    <p class="stay-memo">청소비·서비스 수수료 포함 총액이에요. 침실·욕실은 전용이지만 주방·거실은 호스트와 공유할 수 있어요. 아파트 전체를 원하면 +12만원.</p>
+    <p class="stay-foot">
+      <span class="stay-where">대성당·알팔파 인근 중심가</span>
+      
+      <a class="stay-book" href="https://www.airbnb.co.kr/rooms/22217584" target="_blank" rel="noopener">예약 페이지 열기</a>
+    </p>
+  </div>
+</article>
+
+<article class="stay">
+  <p class="stay-no">3</p>
+  <div class="stay-body">
+    <p class="stay-when">그라나다 · 2/18–20 · 2박 · 2/18 체크인</p>
+    <h3>에어비앤비 「시내 중심가의 스마트한 아파트」 <span class="grade">에어비앤비</span></h3>
+    <p class="stay-meta">평점 <b>4.9 · 541후기</b> · 1박 <b>83,328원</b> · 구간 총 <b>166,656원</b>(2인)</p>
+    <p class="stay-memo">알함브라 가는 날 아침 이동이 짧아요. 에어비앤비는 체크아웃 후 짐 보관을 안 해 줘서 2/20은 라커를 써요.</p>
+    <p class="stay-foot">
+      <span class="stay-where">대성당 옆 중심가</span>
+      
+      <a class="stay-book" href="https://www.airbnb.co.kr/rooms/43741718" target="_blank" rel="noopener">예약 페이지 열기</a>
+    </p>
+  </div>
+</article>
+
+<article class="stay">
+  <p class="stay-no">4</p>
+  <div class="stay-body">
+    <p class="stay-when">바르셀로나 · 2/20–23 · 3박 · 2/20 체크인</p>
+    <h3>Vincci Marítimo <span class="grade">4성급</span></h3>
+    <p class="stay-meta">평점 <b>4.4 · 3,400후기</b> · 1박 <b>138,930원</b> · 구간 총 <b>416,790원</b>(2인)</p>
+    <p class="stay-memo">이번 여행에서 유일하게 4성급을 유지한 구간이에요. 사그라다·람블라스가 10분대이고, 도시세 €8.40·1인·1박(77,002원)은 별도예요.</p>
+    <p class="stay-foot">
+      <span class="stay-where">델 마르(L2) 역 앞 · 바르셀로네타 6km</span>
+      <a class="stay-loc" href="https://www.google.com/maps/search/?api=1&query=Vincci+Marítimo+Barcelona" target="_blank" rel="noopener">지도에서 보기</a>
+      <a class="stay-book" href="https://www.google.com/travel/search?q=Barcelona%20hotels&checkin=2027-02-20&checkout=2027-02-23&hl=ko&gl=kr&ved=2ahUKEwjSnLijk6iYAxVfWcIFHZoJLxIQyvcEegUIAxCcBA&qs=MiZDaGdJdHZxVDFlLTNqZDNyQVJvTEwyY3ZNWFJtYUhjemRqUVFBUTgN&ts=CAESCgoCCAMKAggDEAAaWAo6EjgyJTB4MTJhNDk4MTY3MThlMzBlNToweDQ0YjBmYjNkNGY0NzY2MGE6D-uwlOultOyFgOuhnOuCmBIaEhQKBwjqDxAMGAYSBwjqDxAMGAcYATICEAAqCwoJOgNLUldiAggB" target="_blank" rel="noopener">예약 페이지 열기</a>
+    </p>
+  </div>
+</article>
 </section>
 
 <section class="cal">
