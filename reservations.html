@@ -74,6 +74,38 @@ tr.detail td{border-bottom:2px solid var(--rule-strong);padding-top:0}
 .stay-meta{margin:0 0 8px;font-size:13px;color:var(--ink-soft)}
 .stay-meta b{font-family:var(--font-mono);color:var(--ink);font-variant-numeric:tabular-nums}
 .stay-memo{margin:0 0 12px;font-size:13px;color:var(--ink-soft);max-width:70ch}
+
+/* ── 도시별 Top 3 ─────────────────────────────── */
+.t3{max-width:var(--maxw);margin:0 auto;padding:40px var(--pad-x) 10px}
+.t3 .head h2{font-family:var(--font-display);font-weight:700;font-size:var(--fs-h3);margin:0 0 8px}
+.t3 .head p{margin:0 0 24px;color:var(--ink-soft);font-size:var(--fs-small);max-width:70ch}
+.t3city{border-top:1px solid var(--rule);padding:22px 0 4px}
+.t3-when{font-family:var(--font-mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--accent);margin:0 0 6px}
+.t3-intro{margin:0 0 16px;font-size:13px;color:var(--ink-soft);max-width:70ch}
+.t3-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--rule-strong)}
+.t3-grid .pick-가성비,.t3-grid .pick-추천{border-right:1px solid var(--rule)}
+.t3-grid > div{padding:14px 16px 16px}
+.t3-role{font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;margin:0 0 8px;
+  color:var(--muted);text-transform:uppercase}
+.pick-추천{background:var(--paper-2)}
+.pick-추천 .t3-role{color:var(--accent)}
+.t3 h3{font-family:var(--font-display);font-weight:700;font-size:15px;line-height:1.35;margin:0 0 4px}
+.t3 h3 a{text-decoration:none;border-bottom:1px solid currentColor;color:var(--ink)}
+.t3-kind{margin:0 0 8px;font-size:11px;color:var(--muted)}
+.t3-num{margin:0 0 2px;font-size:12px;color:var(--ink-soft)}
+.t3-num b{font-family:var(--font-mono);font-size:15px;color:var(--ink);font-variant-numeric:tabular-nums}
+.t3-score{margin:0 0 6px;font-family:var(--font-mono);font-size:11px;color:var(--ink-soft)}
+.t3-where{margin:0 0 6px;font-size:11px;color:var(--accent);line-height:1.5}
+.t3-why{margin:0 0 10px;font-size:12px;color:var(--ink-soft);line-height:1.65}
+.t3-note{margin:20px 0 0;font-size:12px;color:var(--muted);max-width:74ch;border-top:1px solid var(--rule);padding-top:14px}
+.t3-link{margin:0}
+.t3-link a{font-family:var(--font-mono);font-size:11px;letter-spacing:.03em;text-decoration:none;
+  border:1px solid var(--accent);color:var(--accent);padding:3px 9px;display:inline-block}
+@media (max-width:820px){
+  .t3-grid{grid-template-columns:1fr}
+  .t3-grid .pick-가성비,.t3-grid .pick-추천{border-right:none;border-bottom:1px solid var(--rule)}
+}
 .ledger{width:100%;border-collapse:collapse;font-size:var(--fs-small);margin:0}
 .ledger caption{text-align:left;font-family:var(--font-mono);font-size:12px;letter-spacing:.1em;
   text-transform:uppercase;color:var(--muted);padding-bottom:12px}
@@ -161,6 +193,162 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 <b>2026-12-21</b>  사그라다(2개월 전) · 부엘링 · 라이언
 <b>2026-12-20</b>  몬세라트 교통 · (선택) 투리나 2월 편성 확인
 <b>2027-01-22</b>  에스콜라니아(1개월 전) · 알사 버스</div>
+</section>
+
+<section class="t3">
+  <div class="head">
+    <h2>도시별 Top 3 — 품질 · 비용 · 동선</h2>
+    <p>같은 날짜(2인·세금 포함)로 조회한 값 중에서 <b>세 갈래로 하나씩</b> 골랐어요.
+       <b>가성비</b>는 돈을 가장 적게 쓰는 쪽, <b>추천</b>은 셋을 다 따졌을 때의 균형점, <b>품질</b>은 등급·평점을 우선한 쪽이에요.
+       동선은 “관광지까지 걸어서 몇 분인가”와 “도착·출발일에 짐을 어디에 두는가”로 판단했습니다.</p>
+  </div>
+
+  <section class="t3city">
+    <p class="t3-when">포르투 · 2/14–16 · 2박</p>
+    <p class="t3-intro">관광지가 반경 1km라 어디를 잡아도 동선이 크게 나빠지지 않아요. 대신 <b>숙소 등급에 돈을 쓸지</b>가 갈립니다.</p>
+    <div class="t3-grid">
+      <div class="t3 pick-가성비">
+        <p class="t3-role">가성비</p>
+        <h3><a href="https://www.google.com/travel/search?q=Porto%20hotels&checkin=2027-02-14&checkout=2027-02-16&hl=ko&gl=kr" target="_blank" rel="noopener">The Central House Porto Ribeira</a></h3>
+        <p class="t3-kind">부티크 호스텔</p>
+        <p class="t3-num"><b>61,071원</b>/1박 · 총 <b>122,142원</b></p>
+        <p class="t3-score">4.4 · 697후기</p>
+        <p class="t3-where">리베이라 강변 · 상벤투 역 도보 12분</p>
+        <p class="t3-why">1박 6.1만원. 리베이라·동 루이스 다리·그레이엄스까지 도보 5~10분이라 <b>이 여행 동선에는 오히려 최적</b>. 다만 호스텔 성격이고 조식은 유료예요.</p>
+        <p class="t3-link"><a href="https://www.google.com/travel/search?q=Porto%20hotels&checkin=2027-02-14&checkout=2027-02-16&hl=ko&gl=kr" target="_blank" rel="noopener">예약 페이지</a></p>
+      </div>
+      <div class="t3 pick-추천">
+        <p class="t3-role">추천</p>
+        <h3><a href="https://www.google.com/travel/search?q=Porto%20hotels&checkin=2027-02-14&checkout=2027-02-16&hl=ko&gl=kr&ved=2ahUKEwi5ismEk6iYAxU5UsIFHQrQC-QQyvcEegQIAxA7&qs=MidDaGtJc0pmaC1jX3l3T3NjR2cwdlp5OHhNV05zWjJadVpITmZFQUU4DQ&ts=CAESCgoCCAMKAggDEAAaUQozEjEyJDB4ZDI0NjVhYmM0ZTE1M2MxOjB4YTY0OGQ5NTY0MGIxMTRiYzoJ7Y-s66W07YagEhoSFAoHCOoPEAwYBhIHCOoPEAwYBxgBMgIQACoLCgk6A0tSV2ICCAE" target="_blank" rel="noopener">Porto A.S. 1829 Hotel</a></h3>
+        <p class="t3-kind">4성급</p>
+        <p class="t3-num"><b>95,358원</b>/1박 · 총 <b>190,716원</b></p>
+        <p class="t3-score">4.6 · 793후기</p>
+        <p class="t3-where">루아 다스 플로레스 · 상벤투 역 도보 6분</p>
+        <p class="t3-why">가성비와 품질의 균형점. 5성급을 내리고 고른 4성급이고, 렐루 서점·볼량 시장이 도보 10분. 22:00 심야 도착에도 메트로 한 번으로 들어와요.</p>
+        <p class="t3-link"><a href="https://www.google.com/travel/search?q=Porto%20hotels&checkin=2027-02-14&checkout=2027-02-16&hl=ko&gl=kr&ved=2ahUKEwi5ismEk6iYAxU5UsIFHQrQC-QQyvcEegQIAxA7&qs=MidDaGtJc0pmaC1jX3l3T3NjR2cwdlp5OHhNV05zWjJadVpITmZFQUU4DQ&ts=CAESCgoCCAMKAggDEAAaUQozEjEyJDB4ZDI0NjVhYmM0ZTE1M2MxOjB4YTY0OGQ5NTY0MGIxMTRiYzoJ7Y-s66W07YagEhoSFAoHCOoPEAwYBhIHCOoPEAwYBxgBMgIQACoLCgk6A0tSV2ICCAE" target="_blank" rel="noopener">예약 페이지</a></p>
+      </div>
+      <div class="t3 pick-품질">
+        <p class="t3-role">품질</p>
+        <h3><a href="https://www.google.com/travel/search?q=Porto%20hotels&checkin=2027-02-14&checkout=2027-02-16&hl=ko&gl=kr&ved=2ahUKEwi5ismEk6iYAxU5UsIFHQrQC-QQyvcEegUI" target="_blank" rel="noopener">Pestana A Brasileira Porto</a></h3>
+        <p class="t3-kind">5성급·헤리티지</p>
+        <p class="t3-num"><b>180,855원</b>/1박 · 총 <b>361,710원</b></p>
+        <p class="t3-score">4.8 · 3,700후기</p>
+        <p class="t3-where">아베니다 두스 알리아두스 · 상벤투 240m</p>
+        <p class="t3-why">후기 3,700건에 4.8이라 흔들림이 없어요. 상벤투 역 240m로 <b>동선 손해가 거의 없이</b> 등급만 올리는 선택. 1박 18만원이라 예산은 +17만원.</p>
+        <p class="t3-link"><a href="https://www.google.com/travel/search?q=Porto%20hotels&checkin=2027-02-14&checkout=2027-02-16&hl=ko&gl=kr&ved=2ahUKEwi5ismEk6iYAxU5UsIFHQrQC-QQyvcEegUI" target="_blank" rel="noopener">예약 페이지</a></p>
+      </div></div>
+  </section>
+
+  <section class="t3city">
+    <p class="t3-when">세비야 · 2/16–18 · 2박</p>
+    <p class="t3-intro">확정안(에어비앤비 트윈 14.5만)이 이미 <b>세비야 중심가 최저 구간</b>이에요. 호텔로 올리면 값이 확 뛰니 비교 기준을 같이 적어 둡니다.</p>
+    <div class="t3-grid">
+      <div class="t3 pick-가성비">
+        <p class="t3-role">가성비</p>
+        <h3><a href="https://www.airbnb.co.kr/rooms/22217584" target="_blank" rel="noopener">에어비앤비 「넓은 트윈 침실과 욕실」</a></h3>
+        <p class="t3-kind">에어비앤비</p>
+        <p class="t3-num"><b>72,267원</b>/1박 · 총 <b>144,534원</b></p>
+        <p class="t3-score">4.81 · 443후기</p>
+        <p class="t3-where">대성당·알팔파 사이 중심가</p>
+        <p class="t3-why"><b>이 도시 1순위.</b> 대성당 도보 5분, 2박 14.5만원(수수료 포함). 침실·욕실 전용이지만 주방은 공유 가능. 도착일 짐 보관은 호스트 협의가 필요해요.</p>
+        <p class="t3-link"><a href="https://www.airbnb.co.kr/rooms/22217584" target="_blank" rel="noopener">예약 페이지</a></p>
+      </div>
+      <div class="t3 pick-추천">
+        <p class="t3-role">추천</p>
+        <h3><a href="https://www.google.com/travel/search?q=Sevilla%20hotels&checkin=2027-02-16&checkout=2027-02-18&hl=ko&gl=kr" target="_blank" rel="noopener">Hotel Las Casas de la Judería</a></h3>
+        <p class="t3-kind">4성급·부티크</p>
+        <p class="t3-num"><b>203,551원</b>/1박 · 총 <b>407,102원</b></p>
+        <p class="t3-score">4.5 · 2,500후기</p>
+        <p class="t3-where">산타크루스 유대인 지구 · 대성당 도보 6분</p>
+        <p class="t3-why">세비야다운 파티오·지붕 수영장이 있는 부티크. <b>프런트가 24시간이라 도착일 짐 걱정을 통째로 없애 줍니다.</b> 에어비앤비보다 2박 +26만원.</p>
+        <p class="t3-link"><a href="https://www.google.com/travel/search?q=Sevilla%20hotels&checkin=2027-02-16&checkout=2027-02-18&hl=ko&gl=kr" target="_blank" rel="noopener">예약 페이지</a></p>
+      </div>
+      <div class="t3 pick-품질">
+        <p class="t3-role">품질</p>
+        <h3><a href="https://www.google.com/travel/search?q=Sevilla%20hotels&checkin=2027-02-16&checkout=2027-02-18&hl=ko&gl=kr&ved=2ahUKEwimsunNlKiYAxXKRMIFHRzDDqAQyvcEeg" target="_blank" rel="noopener">H10 Casa de la Plata</a></h3>
+        <p class="t3-kind">4성급 신축</p>
+        <p class="t3-num"><b>281,608원</b>/1박 · 총 <b>563,216원</b></p>
+        <p class="t3-score">4.8 · 1,200후기</p>
+        <p class="t3-where">구시가 보행 거리 · 대성당 도보 4분</p>
+        <p class="t3-why">후기 4.8에 신축. 세비야 중심에서 <b>품질 대비 가장 안정적인 선택</b>. 2박 56만원이라 예산 우선이면 여기까지 올릴 필요는 없어요.</p>
+        <p class="t3-link"><a href="https://www.google.com/travel/search?q=Sevilla%20hotels&checkin=2027-02-16&checkout=2027-02-18&hl=ko&gl=kr&ved=2ahUKEwimsunNlKiYAxXKRMIFHRzDDqAQyvcEeg" target="_blank" rel="noopener">예약 페이지</a></p>
+      </div></div>
+  </section>
+
+  <section class="t3city">
+    <p class="t3-when">그라나다 · 2/18–20 · 2박</p>
+    <p class="t3-intro">여기는 <b>위치가 값을 결정</b>해요. 알바이신·대성당 쪽은 비싸고, 역·외곽은 싸지만 알함브라 가는 날 아침이 길어집니다.</p>
+    <div class="t3-grid">
+      <div class="t3 pick-가성비">
+        <p class="t3-role">가성비</p>
+        <h3><a href="https://www.google.com/travel/search?q=Granada%2C%20Spain%20hotels&checkin=2027-02-18&checkout=2027-02-20&hl=ko&gl=kr" target="_blank" rel="noopener">ibis Granada</a></h3>
+        <p class="t3-kind">3성급</p>
+        <p class="t3-num"><b>144,742원</b>/1박 · 총 <b>289,484원</b></p>
+        <p class="t3-score">4.3 · 3,100후기</p>
+        <p class="t3-where">AVE 역·외곽 · 대성당 버스 15분</p>
+        <p class="t3-why">가장 싼 호텔이지만 <b>중심까지 버스가 필요</b>해요. 08:30 알함브라 입장 날 아침이 빡빡해지는 게 유일한 흠.</p>
+        <p class="t3-link"><a href="https://www.google.com/travel/search?q=Granada%2C%20Spain%20hotels&checkin=2027-02-18&checkout=2027-02-20&hl=ko&gl=kr" target="_blank" rel="noopener">예약 페이지</a></p>
+      </div>
+      <div class="t3 pick-추천">
+        <p class="t3-role">추천</p>
+        <h3><a href="https://www.airbnb.co.kr/rooms/43741718" target="_blank" rel="noopener">에어비앤비 「시내 중심가의 스마트한 아파트」</a></h3>
+        <p class="t3-kind">에어비앤비</p>
+        <p class="t3-num"><b>83,328원</b>/1박 · 총 <b>166,656원</b></p>
+        <p class="t3-score">4.9 · 541후기</p>
+        <p class="t3-where">대성당 옆 중심가</p>
+        <p class="t3-why"><b>값·위치·평점 셋 다 이겨요.</b> 후기 4.9, 2박 16.7만원, C30 알함브라 버스 도보 5분. 단점은 체크아웃 후 짐 보관이 안 된다는 것(플라사 누에바 라커로 해결).</p>
+        <p class="t3-link"><a href="https://www.airbnb.co.kr/rooms/43741718" target="_blank" rel="noopener">예약 페이지</a></p>
+      </div>
+      <div class="t3 pick-품질">
+        <p class="t3-role">품질</p>
+        <h3><a href="https://www.google.com/travel/search?q=Granada%2C%20Spain%20hotels&checkin=2027-02-18&checkout=2027-02-20&hl=ko&gl=kr&ved=2ahUKEwiWz9e1laiYAxUARMIFHXi" target="_blank" rel="noopener">Boutique Hotel Luna Granada Centro</a></h3>
+        <p class="t3-kind">4성급 부티크</p>
+        <p class="t3-num"><b>233,321원</b>/1박 · 총 <b>466,642원</b></p>
+        <p class="t3-score">4.8 · 712후기</p>
+        <p class="t3-where">쇼핑 거리 중심 · 대성당 도보 4분</p>
+        <p class="t3-why">4.8에 712후기. <b>프런트가 있어 2/20 짐 걱정이 사라지는 것</b>이 실질 이득이에요. 2박 46.7만원(에어비앤비 대비 +30만원).</p>
+        <p class="t3-link"><a href="https://www.google.com/travel/search?q=Granada%2C%20Spain%20hotels&checkin=2027-02-18&checkout=2027-02-20&hl=ko&gl=kr&ved=2ahUKEwiWz9e1laiYAxUARMIFHXi" target="_blank" rel="noopener">예약 페이지</a></p>
+      </div></div>
+  </section>
+
+  <section class="t3city">
+    <p class="t3-when">바르셀로나 · 2/20–23 · 3박</p>
+    <p class="t3-intro">3박이라 차액이 3배로 붙어요. 그리고 <b>중심 접근 vs 공항·해변</b>이 정면으로 갈립니다 — 이 도시만 성격이 다릅니다.</p>
+    <div class="t3-grid">
+      <div class="t3 pick-가성비">
+        <p class="t3-role">가성비</p>
+        <h3><a href="https://www.google.com/travel/search?q=Barcelona%20hotels&checkin=2027-02-20&checkout=2027-02-23&hl=ko&gl=kr" target="_blank" rel="noopener">Generator Barcelona</a></h3>
+        <p class="t3-kind">4성급 호스텔</p>
+        <p class="t3-num"><b>68,074원</b>/1박 · 총 <b>204,222원</b></p>
+        <p class="t3-score">4.5 · 9,600후기</p>
+        <p class="t3-where">그라시아 · 구엘 공원 도보 20분</p>
+        <p class="t3-why">후기 9,600건에 4.5. 3박 20.4만원으로 <b>확정안보다 21만원 절약</b>. 그라시아 지구라 구엘·카사 바트요 쪽 동선은 오히려 좋아요. 중심·공항은 메트로.</p>
+        <p class="t3-link"><a href="https://www.google.com/travel/search?q=Barcelona%20hotels&checkin=2027-02-20&checkout=2027-02-23&hl=ko&gl=kr" target="_blank" rel="noopener">예약 페이지</a></p>
+      </div>
+      <div class="t3 pick-추천">
+        <p class="t3-role">추천</p>
+        <h3><a href="https://www.google.com/travel/search?q=Barcelona%20hotels&checkin=2027-02-20&checkout=2027-02-23&hl=ko&gl=kr&ved=2ahUKEwjSnLijk6iYAxVfWcIFHZoJLxIQyvcEegUI" target="_blank" rel="noopener">H10 Marina Barcelona</a></h3>
+        <p class="t3-kind">4성급</p>
+        <p class="t3-num"><b>142,878원</b>/1박 · 총 <b>428,634원</b></p>
+        <p class="t3-score">4.3 · 4,600후기</p>
+        <p class="t3-where">올림픽항 · 마리나 역 도보 5분 · 해변 600m</p>
+        <p class="t3-why">확정안(Vincci)보다 3박 <b>+11,844원</b>인데 중심·고딕지구 접근이 10분대로 줄어요. 4성급 유지 조건에서 동선을 사는 가장 싼 방법.</p>
+        <p class="t3-link"><a href="https://www.google.com/travel/search?q=Barcelona%20hotels&checkin=2027-02-20&checkout=2027-02-23&hl=ko&gl=kr&ved=2ahUKEwjSnLijk6iYAxVfWcIFHZoJLxIQyvcEegUI" target="_blank" rel="noopener">예약 페이지</a></p>
+      </div>
+      <div class="t3 pick-품질">
+        <p class="t3-role">품질</p>
+        <h3><a href="https://www.google.com/travel/search?q=Barcelona%20hotels&checkin=2027-02-20&checkout=2027-02-23&hl=ko&gl=kr&ved=2ahUKEwjSnLijk6iYAxVfWcIFHZoJLxIQyvcEegUI" target="_blank" rel="noopener">INNSiDE by Meliá Barcelona Apolo</a></h3>
+        <p class="t3-kind">4성급</p>
+        <p class="t3-num"><b>170,223원</b>/1박 · 총 <b>510,669원</b></p>
+        <p class="t3-score">4.5 · 1,300후기</p>
+        <p class="t3-where">파랄렐 · 람블라스 도보 10분</p>
+        <p class="t3-why"><b>동선이 가장 좋은 4성급.</b> 람블라스·고딕·보케리아가 도보권이라 3일 내내 메트로를 덜 타요. 3박 51만원(확정안 대비 +9.4만).</p>
+        <p class="t3-link"><a href="https://www.google.com/travel/search?q=Barcelona%20hotels&checkin=2027-02-20&checkout=2027-02-23&hl=ko&gl=kr&ved=2ahUKEwjSnLijk6iYAxVfWcIFHZoJLxIQyvcEegUI" target="_blank" rel="noopener">예약 페이지</a></p>
+      </div></div>
+  </section>
+  <p class="t3-note">예산안(아래 확정안)과 견주면 — 포르투·세비야·그라나다의 추천안이 그대로 확정안이에요.
+     바르셀로나만 확정안(Vincci Marítimo 416,790원)이 추천안(H10 428,634원)보다 1.2만원 싸서 예산안을 유지했어요.
+     세 곳을 추천안 그대로 잡으면 9박 합계가 <b>918,696원</b>, 바르셀로나까지 H10으로 올리면 <b>930,540원</b>이에요.</p>
 </section>
 
 <section class="stays">
@@ -265,7 +453,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
   <div style="margin-top:34px"><table class="ledger">
       <caption>관광 동선 출발지 — 숙소에서 얼마나 편하게 나가는가</caption>
       <thead><tr><th scope="col">도시</th><th scope="col">평가</th><th scope="col">이유</th></tr></thead>
-      <tbody><tr><td class="nm">포르투</td><td><span class="dot best"></span>숙소가 관광지 한가운데</td><td class="note">렐루·볼량·리베이라·다리 상층이 도보 10~15분. 이 여행에서 동선이 가장 좋아요.</td></tr><tr><td class="nm">세비야</td><td><span class="dot good"></span>중심가지만 도착일이 함정</td><td class="note">대성당·알팔파·산타크루스 도보 5~10분. 스페인 광장은 도보 25분/택시 8분.</td></tr><tr><td class="nm">그라나다</td><td><span class="dot good"></span>중심가지만 마지막 날이 함정</td><td class="note">대성당·타파스 골목 도보 3~5분, 알함브라 C30 버스 5분. 알바이신은 도보 15분(오르막).</td></tr><tr><td class="nm">바르셀로나</td><td><span class="dot fair"></span>공항엔 최고, 중심엔 보통</td><td class="note">공항·해변은 최상이지만 구엘·사그라다·람블라스까지 메트로 15~25분(환승 1회). 하루 2회 왕복이면 1시간이 이동이에요. 중심 접근을 우선하면 H10 Marina(올림픽항·1박 142,878원, +3,948원)로 바꾸는 선택지가 있어요.</td></tr></tbody>
+      <tbody><tr><td class="nm">포르투</td><td class="eval"><span class="dot best"></span>숙소가 관광지 한가운데</td><td class="note">렐루·볼량·리베이라·다리 상층이 도보 10~15분. 이 여행에서 동선이 가장 좋아요.</td></tr><tr><td class="nm">세비야</td><td class="eval"><span class="dot good"></span>중심가지만 도착일이 함정</td><td class="note">대성당·알팔파·산타크루스 도보 5~10분. 스페인 광장은 도보 25분/택시 8분.</td></tr><tr><td class="nm">그라나다</td><td class="eval"><span class="dot good"></span>중심가지만 마지막 날이 함정</td><td class="note">대성당·타파스 골목 도보 3~5분, 알함브라 C30 버스 5분. 알바이신은 도보 15분(오르막).</td></tr><tr><td class="nm">바르셀로나</td><td class="eval"><span class="dot fair"></span>공항엔 최고, 중심엔 보통</td><td class="note">공항·해변은 최상이지만 구엘·사그라다·람블라스까지 메트로 15~25분(환승 1회). 하루 2회 왕복이면 1시간이 이동이에요. 중심 접근을 우선하면 H10 Marina(올림픽항·1박 142,878원, +3,948원)로 바꾸는 선택지가 있어요.</td></tr></tbody>
     </table></div>
   <p class="sub" style="font-size:13px;color:var(--muted);max-width:70ch;margin-top:10px">
     결론 — <b>짐을 들고 다니는 날은 2/16(세비야 도착) · 2/20(그라나다 출발) 이틀뿐</b>이에요.
