@@ -74,6 +74,31 @@ tr.detail td{border-bottom:2px solid var(--rule-strong);padding-top:0}
 .stay-meta{margin:0 0 8px;font-size:13px;color:var(--ink-soft)}
 .stay-meta b{font-family:var(--font-mono);color:var(--ink);font-variant-numeric:tabular-nums}
 .stay-memo{margin:0 0 12px;font-size:13px;color:var(--ink-soft);max-width:70ch}
+.ledger{width:100%;border-collapse:collapse;font-size:var(--fs-small);margin:0}
+.ledger caption{text-align:left;font-family:var(--font-mono);font-size:12px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--muted);padding-bottom:12px}
+.ledger th{text-align:left;font-family:var(--font-mono);font-size:11px;font-weight:500;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--muted);padding:0 12px 8px 0;border-bottom:2px solid var(--rule-strong)}
+.ledger td{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.ledger td.nm{font-weight:700;white-space:nowrap;width:90px}
+.ledger td.eval{white-space:nowrap;width:190px;color:var(--ink-soft)}
+.ledger td.note{font-size:13px;color:var(--ink-soft)}
+.stay-route{margin:0 0 12px;background:var(--paper-2);border-left:3px solid var(--rule-strong)}
+.stay-route summary{cursor:pointer;padding:9px 14px;font-family:var(--font-mono);font-size:11px;
+  letter-spacing:.06em;color:var(--ink-soft);list-style:none;display:flex;align-items:center;gap:8px}
+.stay-route summary::-webkit-details-marker{display:none}
+.stay-route summary::before{content:"＋";font-family:var(--font-mono);color:var(--accent)}
+.stay-route[open] summary::before{content:"－"}
+.stay-route dl{display:grid;grid-template-columns:56px 1fr;gap:6px 12px;margin:0;padding:0 14px 12px}
+.stay-route dt{font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;color:var(--muted);padding-top:3px}
+.stay-route dd{margin:0;font-size:13px;color:var(--ink-soft)}
+.stay-route dd.lug{padding-top:2px}
+.tag{display:inline-block;font-family:var(--font-mono);font-size:10px;letter-spacing:.04em;
+  padding:1px 6px;margin-right:8px;border:1px solid currentColor;vertical-align:1px;white-space:nowrap}
+.lug.warn .tag{color:var(--accent)}
+.lug.ok .tag{color:var(--muted)}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:8px;vertical-align:1px}
+.dot.best{background:var(--ok)}.dot.good{background:var(--warn)}.dot.fair{background:var(--accent)}
 .stay-foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0}
 .stay-where{font-size:12px;color:var(--muted)}
 .stay-loc{font-size:12px;font-family:var(--font-mono)}
@@ -142,7 +167,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
   <div class="head">
     <h2>먼저 이 네 곳 — 숙소 확정안</h2>
     <p>이 페이지에서 <b>가장 먼저 해야 할 일</b>은 숙소 네 곳을 <b>무료취소 조건으로 선점</b>하는 거예요.
-       아래 순서대로 체크인 날짜를 넣고 예약 페이지를 열면 돼요. 값은 2026-11-27 재조회 기준이고, 결제 화면에서 한 번 더 확인해 주세요.</p>
+       카드마다 <b>도착 동선 · 출발 동선 · 짐을 어디에 두는지</b>를 같이 적었어요. 값은 2026-11-27 재조회 기준이고, 결제 화면에서 한 번 더 확인해 주세요.</p>
     <p class="sum">합계 <b>918,696원</b> / 9박 · 2인 · 4도시 &nbsp;|&nbsp; 도시세(포르투 18,334 + 바르셀로나 77,002) <b>95,336원 별도</b></p>
   </div>
 
@@ -152,10 +177,18 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
     <p class="stay-when">포르투 · 2/14–16 · 2박 · 2/14 체크인</p>
     <h3>Porto A.S. 1829 Hotel <span class="grade">4성급</span></h3>
     <p class="stay-meta">평점 <b>4.6 · 793후기</b> · 1박 <b>95,358원</b> · 구간 총 <b>190,716원</b>(2인)</p>
-    <p class="stay-memo">5성급을 내리고 고른 4성급이에요. 리베이라·렐루 서점·볼량 시장이 모두 도보권이고, 도시세 €3·1인·1박(18,334원)은 별도예요.</p>
+    <p class="stay-memo">5성급을 내리고 고른 4성급이에요. 렐루 서점·볼량 시장·동 루이스 다리 상층이 모두 도보 10~15분이고, 도시세 €3·1인·1박(18,334원)은 별도예요.</p>
+    <details class="stay-route" >
+      <summary>도착 · 출발 · 짐 <span class="tag ok">짐 보관 불필요</span></summary>
+      <dl>
+        <dt>도착</dt><dd>OPO 공항 → 메트로 E(바이올렛) 트린다데 환승 → 볼량/상벤투, 도어 투 도어 45분. 22:00 도착편이라 <b>숙소까지 짐을 들고 한 번에</b> 갑니다.</dd>
+        <dt>출발</dt><dd>관광지가 전부 반경 1km 안이에요. 2/16 출발은 볼트로 공항 25분(첫 메트로 06:00 전).</dd>
+        <dt>짐</dt><dd class="lug ok">도착일 밤 체크인 · 출발일 새벽 택시라 <b>짐을 맡길 일이 없어요.</b> 호텔 프런트 24시간.</dd>
+      </dl>
+    </details>
     <p class="stay-foot">
-      <span class="stay-where">São Bento 역 도보 6분</span>
-      <a class="stay-loc" href="https://www.google.com/maps/search/?api=1&query=Porto+A.S.+1829+Hotel" target="_blank" rel="noopener">지도에서 보기</a>
+      <span class="stay-where">루아 다스 플로레스 · 상벤투 역 도보 6분</span>
+      <a class="stay-loc" href="https://www.google.com/maps/search/?api=1&query=Porto+A.S.+1829+Hotel+Rua+das+Flores+Porto" target="_blank" rel="noopener">지도</a>
       <a class="stay-book" href="https://www.google.com/travel/search?q=Porto%20hotels&checkin=2027-02-14&checkout=2027-02-16&hl=ko&gl=kr&ved=2ahUKEwi5ismEk6iYAxU5UsIFHQrQC-QQyvcEegQIAxA7&qs=MidDaGtJc0pmaC1jX3l3T3NjR2cwdlp5OHhNV05zWjJadVpITmZFQUU4DQ&ts=CAESCgoCCAMKAggDEAAaUQozEjEyJDB4ZDI0NjVhYmM0ZTE1M2MxOjB4YTY0OGQ5NTY0MGIxMTRiYzoJ7Y-s66W07YagEhoSFAoHCOoPEAwYBhIHCOoPEAwYBxgBMgIQACoLCgk6A0tSV2ICCAE" target="_blank" rel="noopener">예약 페이지 열기</a>
     </p>
   </div>
@@ -168,9 +201,17 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
     <h3>에어비앤비 「넓은 트윈 침실과 욕실」 <span class="grade">에어비앤비</span></h3>
     <p class="stay-meta">평점 <b>4.81 · 443후기</b> · 1박 <b>72,267원</b> · 구간 총 <b>144,534원</b>(2인)</p>
     <p class="stay-memo">청소비·서비스 수수료 포함 총액이에요. 침실·욕실은 전용이지만 주방·거실은 호스트와 공유할 수 있어요. 아파트 전체를 원하면 +12만원.</p>
+    <details class="stay-route" open>
+      <summary>도착 · 출발 · 짐 <span class="tag warn">짐 보관 필요</span></summary>
+      <dl>
+        <dt>도착</dt><dd>SVQ 공항 09:50 → EA 버스 35분 → 플라사 데 아르마스 10:30. <b>체크인은 14:30(셀프 체크인)</b>이라 11:05 대성당부터 14:30까지 짐이 발목을 잡아요.</dd>
+        <dt>출발</dt><dd>2/18 08:00 버스 터미널이 숙소에서 시내버스 15분 — 체크아웃하고 바로 터미널로 가면 되니 <b>출발일 짐 문제는 없어요.</b></dd>
+        <dt>짐</dt><dd class="lug warn"><b>도착일 4시간 공백 → 라커 필수.</b> 플라사 데 아르마스 버스터미널 앞 사설 라커(€6.90/칸·사전예약·24시간)가 대성당 가는 길목이에요. 계획 예산은 €5×2로 잡았지만 실제는 <b>칸당 €6.90</b>이에요. 호스트에게 <b>“짐 먼저 두고 14:30 체크인”</b>을 미리 물어보면 더 싸게 끝납니다.</dd>
+      </dl>
+    </details>
     <p class="stay-foot">
-      <span class="stay-where">대성당·알팔파 인근 중심가</span>
-      
+      <span class="stay-where">대성당·알팔파 사이 중심가</span>
+      <a class="stay-loc" href="https://lockersevilla.com/consigna-plaza-de-armas/" target="_blank" rel="noopener">라커 예약</a>
       <a class="stay-book" href="https://www.airbnb.co.kr/rooms/22217584" target="_blank" rel="noopener">예약 페이지 열기</a>
     </p>
   </div>
@@ -182,10 +223,18 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
     <p class="stay-when">그라나다 · 2/18–20 · 2박 · 2/18 체크인</p>
     <h3>에어비앤비 「시내 중심가의 스마트한 아파트」 <span class="grade">에어비앤비</span></h3>
     <p class="stay-meta">평점 <b>4.9 · 541후기</b> · 1박 <b>83,328원</b> · 구간 총 <b>166,656원</b>(2인)</p>
-    <p class="stay-memo">알함브라 가는 날 아침 이동이 짧아요. 에어비앤비는 체크아웃 후 짐 보관을 안 해 줘서 2/20은 라커를 써요.</p>
+    <p class="stay-memo">알함브라 가는 날 아침 C30 버스 정류장이 도보 5분이라 이동이 짧아요. 다만 하루가 통째로 비는 마지막 날 오전이 문제예요(아래).</p>
+    <details class="stay-route" open>
+      <summary>도착 · 출발 · 짐 <span class="tag warn">짐 보관 필요</span></summary>
+      <dl>
+        <dt>도착</dt><dd>그라나다 버스터미널 11:45 → SN1 시내버스 20분 → 대성당 12:15. <b>체크인 14:00</b>이라 점심 2시간만 짐이 있어요.</dd>
+        <dt>출발</dt><dd>2/20 알바이신 산책(09:30) → 공항버스(11:50). <b>체크아웃 08:00 이후 3시간 50분을 짐 없이</b> 보내야 알바이신 계단을 오를 수 있어요.</dd>
+        <dt>짐</dt><dd class="lug warn"><b>이 여행에서 가장 불편한 날.</b> 에어비앤비는 체크아웃 후 보관을 안 해 줘요. ① 호스트에게 <b>“짐만 11:30까지”</b> 요청(무료인 경우 많음, 가장 편함) ② 안 되면 <b>플라사 누에바 라커</b>(대성당 도보 4분·€5~7/칸·온라인 예약)를 09:00에 맡기고 알바이신 → 11:40 회수 → 그란 비아 공항버스. 알바이신은 계단·자갈이라 <b>캐리어를 끌고는 못 올라가요.</b></dd>
+      </dl>
+    </details>
     <p class="stay-foot">
       <span class="stay-where">대성당 옆 중심가</span>
-      
+      <a class="stay-loc" href="https://plazanuevalocker.com" target="_blank" rel="noopener">라커 예약</a>
       <a class="stay-book" href="https://www.airbnb.co.kr/rooms/43741718" target="_blank" rel="noopener">예약 페이지 열기</a>
     </p>
   </div>
@@ -197,14 +246,31 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
     <p class="stay-when">바르셀로나 · 2/20–23 · 3박 · 2/20 체크인</p>
     <h3>Vincci Marítimo <span class="grade">4성급</span></h3>
     <p class="stay-meta">평점 <b>4.4 · 3,400후기</b> · 1박 <b>138,930원</b> · 구간 총 <b>416,790원</b>(2인)</p>
-    <p class="stay-memo">이번 여행에서 유일하게 4성급을 유지한 구간이에요. 사그라다·람블라스가 10분대이고, 도시세 €8.40·1인·1박(77,002원)은 별도예요.</p>
+    <p class="stay-memo">이번 여행에서 유일하게 4성급을 유지한 구간이에요. 사그라다·람블라스까지 메트로 15분(환승 1회)이고, 도시세 €8.40·1인·1박(77,002원)은 별도예요.</p>
+    <details class="stay-route" >
+      <summary>도착 · 출발 · 짐 <span class="tag ok">짐 보관 불필요</span></summary>
+      <dl>
+        <dt>도착</dt><dd>BCN 공항 15:45 → Aerobús 35분 → 카탈루냐 광장 → L4 직통 셀바 데 마르 17:10 체크인. <b>환승 없이 한 번에</b> 들어와요.</dd>
+        <dt>출발</dt><dd>2/23 06:00 체크아웃 → L4 카탈루냐 20분 → Aerobús. 아침 첫차로 <b>짐 들고 바로 공항</b>이라 마지막 날도 문제 없어요.</dd>
+        <dt>짐</dt><dd class="lug ok">도착·출발 모두 숙소와 공항이 직결이라 <b>라커가 필요 없어요.</b> 4성급 프런트에 체크인 전 보관도 가능합니다.</dd>
+      </dl>
+    </details>
     <p class="stay-foot">
-      <span class="stay-where">델 마르(L2) 역 앞 · 바르셀로네타 6km</span>
-      <a class="stay-loc" href="https://www.google.com/maps/search/?api=1&query=Vincci+Marítimo+Barcelona" target="_blank" rel="noopener">지도에서 보기</a>
+      <span class="stay-where">카레르 델 률 340 · 셀바 데 마르(L4) 도보 2분 · 마르 베야 해변 400m</span>
+      <a class="stay-loc" href="https://www.google.com/maps/search/?api=1&query=Vincci+Marítimo+Carrer+de+Llull+340+Barcelona" target="_blank" rel="noopener">지도</a>
       <a class="stay-book" href="https://www.google.com/travel/search?q=Barcelona%20hotels&checkin=2027-02-20&checkout=2027-02-23&hl=ko&gl=kr&ved=2ahUKEwjSnLijk6iYAxVfWcIFHZoJLxIQyvcEegUIAxCcBA&qs=MiZDaGdJdHZxVDFlLTNqZDNyQVJvTEwyY3ZNWFJtYUhjemRqUVFBUTgN&ts=CAESCgoCCAMKAggDEAAaWAo6EjgyJTB4MTJhNDk4MTY3MThlMzBlNToweDQ0YjBmYjNkNGY0NzY2MGE6D-uwlOultOyFgOuhnOuCmBIaEhQKBwjqDxAMGAYSBwjqDxAMGAcYATICEAAqCwoJOgNLUldiAggB" target="_blank" rel="noopener">예약 페이지 열기</a>
     </p>
   </div>
 </article>
+  <div style="margin-top:34px"><table class="ledger">
+      <caption>관광 동선 출발지 — 숙소에서 얼마나 편하게 나가는가</caption>
+      <thead><tr><th scope="col">도시</th><th scope="col">평가</th><th scope="col">이유</th></tr></thead>
+      <tbody><tr><td class="nm">포르투</td><td><span class="dot best"></span>숙소가 관광지 한가운데</td><td class="note">렐루·볼량·리베이라·다리 상층이 도보 10~15분. 이 여행에서 동선이 가장 좋아요.</td></tr><tr><td class="nm">세비야</td><td><span class="dot good"></span>중심가지만 도착일이 함정</td><td class="note">대성당·알팔파·산타크루스 도보 5~10분. 스페인 광장은 도보 25분/택시 8분.</td></tr><tr><td class="nm">그라나다</td><td><span class="dot good"></span>중심가지만 마지막 날이 함정</td><td class="note">대성당·타파스 골목 도보 3~5분, 알함브라 C30 버스 5분. 알바이신은 도보 15분(오르막).</td></tr><tr><td class="nm">바르셀로나</td><td><span class="dot fair"></span>공항엔 최고, 중심엔 보통</td><td class="note">공항·해변은 최상이지만 구엘·사그라다·람블라스까지 메트로 15~25분(환승 1회). 하루 2회 왕복이면 1시간이 이동이에요. 중심 접근을 우선하면 H10 Marina(올림픽항·1박 142,878원, +3,948원)로 바꾸는 선택지가 있어요.</td></tr></tbody>
+    </table></div>
+  <p class="sub" style="font-size:13px;color:var(--muted);max-width:70ch;margin-top:10px">
+    결론 — <b>짐을 들고 다니는 날은 2/16(세비야 도착) · 2/20(그라나다 출발) 이틀뿐</b>이에요.
+    두 날 모두 라커로 해결되고, 에어비앤비 호스트에게 “짐만 맡아 달라”고 먼저 물어보면 무료로 끝나는 경우가 많아요.
+    짐을 아예 줄이려면 <b>2/20 아침에 캐리어를 공항으로 보내는 대신</b> 그라나다 시내 라커에 두고 알바이신을 가볍게 도는 쪽을 권해요.</p>
 </section>
 
 <section class="cal">
